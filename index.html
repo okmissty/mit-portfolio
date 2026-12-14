@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tyeon Ford, Portfolio for MIT Media Arts and Sciences</title>
+<meta name="description" content="Portfolio of Tyeon Ford for the MIT Program in Media Arts and Sciences: expressive robots, playful learning tools, games, music, and interactive interfaces.">
+<meta name="theme-color" content="#2a3a7a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2322252c'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23F5A623' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/lora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to the projects</a>
+
+<!-- Shared icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-ring" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#2b2e35"/><circle cx="8" cy="8" r="3.6" fill="none" stroke="#F5A623" stroke-width="2"/><circle cx="8" cy="8" r="1.6" fill="#e8e8ee"/></symbol>
+    <symbol id="i-film" viewBox="0 0 16 16"><rect x="1" y="3" width="14" height="10" rx="1" fill="#3b3f4a"/><path d="M6.5 6v4l3.5-2z" fill="#fff"/><rect x="2" y="4" width="1.5" height="1.2" fill="#c9c9c9"/><rect x="2" y="10.8" width="1.5" height="1.2" fill="#c9c9c9"/><rect x="12.5" y="4" width="1.5" height="1.2" fill="#c9c9c9"/><rect x="12.5" y="10.8" width="1.5" height="1.2" fill="#c9c9c9"/></symbol>
+    <symbol id="i-hanger" viewBox="0 0 16 16"><path d="M8 2.2a1.6 1.6 0 0 1 1.6 1.6c0 .9-.7 1.3-1.6 1.9v1L14.6 11a.9.9 0 0 1-.5 1.6H1.9A.9.9 0 0 1 1.4 11L8 6.7" fill="none" stroke="#9a4f6a" stroke-width="1.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-puzzle" viewBox="0 0 16 16"><rect x="1.5" y="1.5" width="13" height="13" rx="2" fill="#f4f1ea" stroke="#3b3f4a"/><text x="8" y="11.6" font-size="10" font-weight="700" text-anchor="middle" fill="#c0392b" font-family="Tahoma,sans-serif">?</text></symbol>
+    <symbol id="i-note" viewBox="0 0 16 16"><path d="M6 12.5V3.5l7-1.5v9" fill="none" stroke="#7A5FB0" stroke-width="1.6"/><circle cx="4.4" cy="12.6" r="2" fill="#7A5FB0"/><circle cx="11.4" cy="11" r="2" fill="#7A5FB0"/></symbol>
+    <symbol id="i-pad" viewBox="0 0 16 16"><rect x="1" y="4.5" width="14" height="7.5" rx="3.6" fill="#3a3d46"/><rect x="3.4" y="7.6" width="3.6" height="1.2" fill="#fff"/><rect x="4.6" y="6.4" width="1.2" height="3.6" fill="#fff"/><circle cx="11" cy="7.4" r=".9" fill="#F2C14E"/><circle cx="12.4" cy="9" r=".9" fill="#4FD8E8"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 16 16"><rect x="1" y="2" width="14" height="9.5" rx="1" fill="#d8d4c6" stroke="#6b6b6b"/><rect x="2.4" y="3.3" width="11.2" height="6.9" fill="#3f6fd6"/><path d="M2.4 8.6c2.4-1.4 5-1.6 11.2-.4v2H2.4z" fill="#58a944"/><rect x="5.5" y="12" width="5" height="1.4" fill="#8a8a8a"/><rect x="4" y="13.4" width="8" height="1.2" fill="#6b6b6b"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 16 16"><rect x="3.5" y="3.5" width="9" height="9" rx="1" fill="#2f6b3a"/><rect x="5.5" y="5.5" width="5" height="5" fill="#a7d18f"/><g stroke="#9aa0a6" stroke-width="1"><path d="M5 1.5v2M8 1.5v2M11 1.5v2M5 12.5v2M8 12.5v2M11 12.5v2M1.5 5h2M1.5 8h2M1.5 11h2M12.5 5h2M12.5 8h2M12.5 11h2"/></g></symbol>
+    <symbol id="i-palette" viewBox="0 0 16 16"><path d="M8 1.5c-3.9 0-6.5 2.7-6.5 6.2C1.5 11.6 4.4 14.5 8 14.5c1.2 0 1.6-.8 1.1-1.7-.6-1 .1-2 1.2-2H12c1.6 0 2.5-1.1 2.5-2.9C14.5 4.4 11.6 1.5 8 1.5z" fill="#f2d7a7" stroke="#8a6a3a"/><circle cx="5" cy="7" r="1.2" fill="#c0392b"/><circle cx="7.6" cy="4.6" r="1.2" fill="#215DC6"/><circle cx="10.6" cy="5.4" r="1.2" fill="#3C8D2E"/></symbol>
+    <symbol id="i-people" viewBox="0 0 16 16"><circle cx="5.2" cy="5" r="2.2" fill="#215DC6"/><path d="M1.2 13c.4-2.6 2-4 4-4s3.6 1.4 4 4z" fill="#215DC6"/><circle cx="11" cy="5.8" r="1.9" fill="#7A5FB0"/><path d="M8.4 13c.3-2.2 1.3-3.3 2.6-3.3s2.6 1.1 3.3 3.3z" fill="#7A5FB0"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 16 16"><path d="M1 4.2c0-.7.5-1.2 1.2-1.2h3.6l1.4 1.5h6.6c.7 0 1.2.5 1.2 1.2v6.9c0 .7-.5 1.2-1.2 1.2H2.2c-.7 0-1.2-.5-1.2-1.2z" fill="#F2C14E" stroke="#C9962A"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="#cfe3ff" stroke="#215DC6"/><path d="M1.5 8h13M8 1.5c-2.2 2.2-2.2 10.8 0 13M8 1.5c2.2 2.2 2.2 10.8 0 13" fill="none" stroke="#215DC6"/></symbol>
+    <symbol id="i-case" viewBox="0 0 16 16"><rect x="1.5" y="4.5" width="13" height="9" rx="1" fill="#8a5a2b"/><path d="M5.5 4.5V3c0-.6.4-1 1-1h3c.6 0 1 .4 1 1v1.5" fill="none" stroke="#5a3a1a" stroke-width="1.2"/><rect x="1.5" y="8" width="13" height="1" fill="#5a3a1a"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 16 16"><path d="M4.5 2h7v3.5a3.5 3.5 0 0 1-7 0z" fill="#F2C14E" stroke="#C9962A"/><path d="M4.5 3.2H2.4c0 1.8.9 2.8 2.4 3M11.5 3.2h2.1c0 1.8-.9 2.8-2.4 3" fill="none" stroke="#C9962A"/><rect x="7.2" y="9" width="1.6" height="2.5" fill="#C9962A"/><rect x="5" y="11.5" width="6" height="2.2" fill="#8a6a3a"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 16 16"><path d="M3 1.5h6.5L13 5v9.5H3z" fill="#fff" stroke="#6b6b6b"/><path d="M9.5 1.5V5H13" fill="#e8e8e8" stroke="#6b6b6b"/><path d="M5 8h6M5 10h6M5 12h4" stroke="#215DC6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 16 16"><rect x="1.5" y="3.5" width="13" height="9" rx="1" fill="#fff" stroke="#6b6b6b"/><path d="M1.8 4l6.2 4.8L14.2 4" fill="none" stroke="#215DC6"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 16 16"><path d="M8 14.2S1.6 10.2 1.6 5.6A3.3 3.3 0 0 1 8 4.1a3.3 3.3 0 0 1 6.4 1.5c0 4.6-6.4 8.6-6.4 8.6z" fill="#c2185b" stroke="#6d0f33"/><path d="M6.4 8.6l.5 1.6.5-1.6M8.6 8.6l.5 1.6.5-1.6" fill="#fff" stroke="#fff" stroke-width=".6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 16 16"><path d="M8 1.6a4.4 4.4 0 0 0-2.6 8c.5.4.8 1 .8 1.6v.6h3.6v-.6c0-.6.3-1.2.8-1.6A4.4 4.4 0 0 0 8 1.6z" fill="#FFE680" stroke="#C9962A"/><rect x="6.2" y="12.4" width="3.6" height="1.2" fill="#8a8a8a"/><rect x="6.6" y="13.8" width="2.8" height="1" fill="#6b6b6b"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 16 16"><circle cx="8" cy="2.2" r="1.4" fill="none" stroke="#555"/><rect x="4" y="3.6" width="8" height="5.4" rx=".6" fill="#fff" stroke="#222"/><circle cx="6.4" cy="6.2" r=".8" fill="#222"/><circle cx="9.6" cy="6.2" r=".8" fill="#222"/><rect x="4.6" y="9.4" width="6.8" height="4.4" rx=".5" fill="#fff" stroke="#222"/><rect x="6.6" y="10.6" width="2.8" height="2" fill="#FF6FB5"/><path d="M4.6 10.6H2.4M11.4 10.6h2.2M6.4 13.8v1.6M9.6 13.8v1.6" stroke="#222"/></symbol>
+  </defs>
+</svg>
+
+<div class="desk">
+<div class="win" id="explorer">
+
+  <!-- Sticky window chrome -->
+  <header class="chrome">
+    <div class="titlebar">
+      <span class="titlebar-text">
+        <svg class="ico16" aria-hidden="true"><use href="#i-folder"/></svg>
+        <span>MIT_Portfolio - Tyeon Ford</span>
+      </span>
+      <span class="winbtns"><span aria-hidden="true">_</span><button type="button" class="win-max" id="win-max" aria-label="View full screen" title="Full screen" hidden>&#9633;</button><span class="x" aria-hidden="true">&#10005;</span></span>
+    </div>
+
+    <nav class="toolbar" aria-label="Sections">
+      <span class="tb-label">Jump to</span>
+      <a class="tb-btn" href="#cat-research">Research and robotics</a>
+      <a class="tb-btn" href="#cat-learning">Learning and teaching</a>
+      <a class="tb-btn" href="#cat-games">Games</a>
+      <a class="tb-btn" href="#cat-creative">Sound and art</a>
+      <a class="tb-btn" href="#cat-systems">Interfaces and systems</a>
+      <a class="tb-btn" href="#cat-sketchbook">Sketchbook</a>
+      <a class="tb-btn" href="#honors">Honors and awards</a>
+      <a class="tb-btn" href="#all-files">All files</a>
+    </nav>
+
+    <div class="addressbar">
+      <span class="addr-label">Address</span>
+      <span class="addr-field">
+        <svg class="ico16" aria-hidden="true"><use href="#i-folder"/></svg>
+        <span id="addr-path">C:\Tyeon\MIT_Portfolio</span>
+      </span>
+    </div>
+  </header>
+
+  <div class="win-body">
+
+    <!-- ============ TASK PANE ============ -->
+    <aside class="taskpane" aria-label="About and navigation">
+      <div class="tp-box">
+        <h2 class="tp-head">About Tyeon</h2>
+        <div class="tp-content tp-about">
+          <div class="tp-me">
+            <img src="assets/img/photo.jpg" alt="Tyeon Ford smiling in a black cap and blue sweater" width="480" height="619">
+            <p><strong>Tyeon Ford</strong><br>pronounced Tie&#8209;on</p>
+          </div>
+          <p>B.S. Computer Science, minor in Mathematics, University of Richmond, May 2027</p>
+          <p>Exchange student, University of Edinburgh, Fall 2026</p>
+        </div>
+      </div>
+
+      <nav class="tp-box" aria-label="Contents">
+        <h2 class="tp-head">Contents</h2>
+        <div class="tp-content tp-jump" id="tp-jump"></div>
+        <noscript><p class="tp-content">Scroll down to see each project.</p></noscript>
+      </nav>
+
+      <div class="tp-box">
+        <h2 class="tp-head">Other places</h2>
+        <ul class="tp-content tp-links">
+          <li><a href="assets/Tyeon_Ford_Resume.pdf"><svg class="ico16" aria-hidden="true"><use href="#i-doc"/></svg>Resume (PDF)</a></li>
+          <li><a href="https://github.com/okmissty"><svg class="ico16" aria-hidden="true"><use href="#i-globe"/></svg>GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/fordtyeon/"><svg class="ico16" aria-hidden="true"><use href="#i-globe"/></svg>LinkedIn</a></li>
+          <li><a href="mailto:tyeondford9@gmail.com"><svg class="ico16" aria-hidden="true"><use href="#i-mail"/></svg>tyeondford9@gmail.com</a></li>
+          <li><a href="https://tyeon.netlify.app/"><svg class="ico16" aria-hidden="true"><use href="#i-monitor"/></svg>Full TyeonOS desktop</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- ============ MAIN ============ -->
+    <main id="main" class="content" tabindex="-1">
+
+      <section class="hero" aria-labelledby="hello">
+        <div class="hero-text">
+          <h1 id="hello">Hi, I&rsquo;m Tyeon.</h1>
+          <p class="hero-lede">I&rsquo;m a computer science student and creative technologist interested in building interactive systems people can understand and shape. My work moves between robotics, creative coding, games, and physical computing, with a focus on expressive behavior and tools that make experimentation accessible.</p>
+
+          <div class="tip" role="note">
+            <svg class="ico16" aria-hidden="true"><use href="#i-bulb"/></svg>
+            <div>
+              <p class="tip-head">How to read this portfolio</p>
+              <p>My work is grouped by type, and you can jump between groups from the bar at the top. Each project lists my role and its status, since some were team efforts and a few are still in progress. For the best view, open it in full screen with the square button at the top right of this window, or press F11 (Control+Command+F on a Mac).</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="ringwin" aria-labelledby="ring-cap">
+          <div class="mini-title">
+            <svg class="ico16" aria-hidden="true"><use href="#i-ring"/></svg>
+            <span>LightRing.exe</span>
+          </div>
+          <div class="ring-screen">
+            <svg id="ring" viewBox="0 0 320 320" role="img" aria-label="Top view of a round robot whose six-LED light ring animates with the selected waveform">
+              <defs>
+                <radialGradient id="bodyGrad" cx="42%" cy="35%" r="70%">
+                  <stop offset="0" stop-color="#4a4e58"/>
+                  <stop offset=".7" stop-color="#2a2d34"/>
+                  <stop offset="1" stop-color="#1c1e23"/>
+                </radialGradient>
+                <radialGradient id="btnGrad" cx="40%" cy="35%" r="70%">
+                  <stop offset="0" stop-color="#ffffff"/>
+                  <stop offset="1" stop-color="#cfd0d6"/>
+                </radialGradient>
+                <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="7"/>
+                </filter>
+              </defs>
+              <circle cx="160" cy="160" r="146" fill="url(#bodyGrad)"/>
+              <path d="M44 112 A126 126 0 0 1 276 112" fill="none" stroke="#5a5e69" stroke-width="10" stroke-linecap="round"/>
+              <circle cx="160" cy="160" r="146" fill="none" stroke="#111" stroke-width="2"/>
+              <g id="ring-glow" filter="url(#glow)"></g>
+              <g id="ring-leds"></g>
+              <circle cx="160" cy="160" r="44" fill="url(#btnGrad)" stroke="#9ea0a8" stroke-width="1.5"/>
+              <circle cx="160" cy="160" r="10" fill="none" stroke="#b9bac1" stroke-width="2"/>
+            </svg>
+            <div class="scope" aria-hidden="true">
+              <canvas id="scope" width="560" height="96"></canvas>
+              <div class="readout"><span id="ro-wave">sinusoidal</span><span id="ro-val">0.00</span></div>
+            </div>
+          </div>
+          <div class="ring-controls">
+            <fieldset>
+              <legend>Waveform</legend>
+              <div class="seg" id="wave-seg">
+                <button type="button" data-wave="sinusoidal" aria-pressed="true">Sinusoidal</button>
+                <button type="button" data-wave="triangle" aria-pressed="false">Triangle</button>
+                <button type="button" data-wave="rectangle" aria-pressed="false">Rectangle</button>
+                <button type="button" data-wave="modulated" aria-pressed="false">Modulated</button>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Color</legend>
+              <div class="swatches" id="color-seg">
+                <button type="button" data-color="#F5A623" aria-pressed="true"><span style="background:#F5A623"></span>Amber, attention</button>
+                <button type="button" data-color="#4FD8E8" aria-pressed="false"><span style="background:#4FD8E8"></span>Cyan, idle</button>
+                <button type="button" data-color="#B79CFF" aria-pressed="false"><span style="background:#B79CFF"></span>Violet</button>
+              </div>
+            </fieldset>
+            <div class="ring-row">
+              <label class="slider">Speed <input type="range" id="speed" min="0.2" max="2" step="0.05" value="0.8"></label>
+              <button type="button" class="xp-btn" id="sound-btn" aria-pressed="false">Sound off</button>
+              <button type="button" class="xp-btn" id="play-btn" aria-pressed="true">Pause</button>
+            </div>
+          </div>
+          <figcaption id="ring-cap">A browser sketch of the light library I built for the iRobot Create 3&rsquo;s six-LED light ring. Its four waveforms follow the signal shapes <a href="https://doi.org/10.1007/s12369-017-0431-x">Baraka and Veloso</a> defined for expressive robot lights. Turn on sound to hear the brightness as a tone.</figcaption>
+        </figure>
+      </section>
+
+      <!-- ============ WORK, GROUPED BY TYPE ============ -->
+      <section class="cat spy" id="cat-research" data-path="Research_and_robotics" data-name="Research and robotics" aria-labelledby="h-research">
+        <h2 class="section-head" id="h-research"><svg class="ico16" aria-hidden="true"><use href="#i-folder"/></svg>Research and robotics</h2>
+        <div class="projects">
+        <article class="proj proj-l" id="light" data-short="Robots that speak in light" data-icon="i-ring">
+          <div class="proj-strip">
+            <svg class="ico16" aria-hidden="true"><use href="#i-ring"/></svg>
+            <span class="fname">hive_lab_light_ring.exe</span>
+            <span class="kind">Undergraduate research</span>
+          </div>
+          <div class="proj-body">
+            <h3>Robots that speak in light</h3>
+            <p class="lede">My undergraduate research in the HIVE Lab at the University of Richmond started with a light-up accessory for a robot&rsquo;s gripper and grew into a question: can a robot show its internal state, like attention, hesitation, or readiness, to a person nearby using only light and color?</p>
+
+            <div class="proj-cols">
+              <div class="prose">
+                <h4 class="arc-head">How the research built up</h4>
+                <ol class="arc">
+                  <li>
+                    <p><strong>A light-up fan for the robot&rsquo;s gripper.</strong></p>
+<ul class="did">
+                  <li>Noticed our robot could move its arm, open and close its grippers, and rotate its wrist, so it could hold something and move it expressively.</li>
+                  <li>Got the idea for an accessory from a costume design class I had just taken, and sketched several designs over photos of the robot, including a spiral windmill.</li>
+                  <li>Chose a fan inspired by a folding fan and an orange slice. Each half attaches to one side of the gripper, so the fan opens and closes with it.</li>
+                  <li>Pitched it to Dr. Martin, modeled it in Rhino 8, and 3D printed prototypes until I reached the final design.</li>
+                  <li>Soldered the LEDs, battery, and wires myself and attached them to each fan.</li>
+                </ul>
+                    <div class="slideshow" data-label="Fan design process" data-ratio="6/5">
+                      <figure><img src="assets/img/fan-design-1.jpg" alt="Design 1 sketch drawn over a photo of the robot: a two-part fan on the gripper with red LED dots along the edge, with a folding fan and an orange slice as references" width="530" height="441" loading="lazy"><figcaption>Design 1, the one I chose</figcaption></figure>
+                      <figure><img src="assets/img/fan-design-5.jpg" alt="Design 5 sketch drawn over a photo of the robot: curling spiral arms with LEDs on the gripper, with a spiral and a pinwheel as references" width="530" height="441" loading="lazy"><figcaption>Design 5, a spiral windmill I also explored</figcaption></figure>
+                      <figure><img src="assets/img/fan-design-2.jpg" alt="Fan 2.0 sketch: a refined half-circle fan with a screw-on mount" width="672" height="796" loading="lazy"><figcaption>Fan 2.0, a refined design with a screw-on mount</figcaption></figure>
+                      <figure><img src="assets/img/fan-printing.jpg" alt="A 3D printer printing two yellow half-circle fan pieces" width="1000" height="833" loading="lazy"><figcaption>Printing a prototype</figcaption></figure>
+                      <figure><img src="assets/img/fan-prototype.jpg" alt="Two yellow half-circle fan pieces mounted on the two sides of the robot&rsquo;s gripper, held up in a hand" width="1000" height="833" loading="lazy"><figcaption>An early yellow prototype on the gripper. The final fans are black.</figcaption></figure>
+                      <figure><img src="assets/img/fan-circuit.jpg" alt="Three NeoPixel LEDs wired and soldered to a small QT Py controller board on a yellow half-circle fan prototype" width="696" height="1047" loading="lazy"><figcaption>NeoPixels I wired and soldered to a QT Py controller inside a prototype fan</figcaption></figure>
+                      
+                    </div>
+                  </li>
+                  <li>
+                    <p><strong>Wearables for a performance.</strong></p>
+<ul class="did">
+                  <li>Made light-up wristbands for the dancers in <a href="#interconnected">Interconnected</a>, a dance where people and robots move together, built around Circuit Playground boards.</li>
+                  <li>The robots in the performance use my final fan design.</li>
+                </ul>
+                  </li>
+                  <li>
+                    <p><strong>A light library for the robots.</strong></p>
+<ul class="did">
+                  <li>Built a waveform library with four classes (sinusoidal, triangle, rectangle, and modulated), based on the signal shapes <a href="https://doi.org/10.1007/s12369-017-0431-x">Baraka and Veloso</a> defined for revealing a robot&rsquo;s state through light.</li>
+                  <li>It drives light animations on the iRobot Create 3 light ring and on NeoPixel LED strips.</li>
+                  <li>The animations are controlled over ROS2 topics, so a robot&rsquo;s light can follow its actual task state in real time. They fed into the performance and our lab&rsquo;s study of robot expression.</li>
+                  <li>Also assisted on multi-robot coordination algorithms for humans and robots working safely in close proximity.</li>
+                </ul>
+                    <figure class="wavestrip">
+                      <svg id="wavestrip" viewBox="0 0 880 150" role="img" aria-label="The four waveform shapes: sinusoidal, triangle, rectangle, and modulated"></svg>
+                      <figcaption>The four waveforms in my library, after Baraka and Veloso (2018). Each one maps time to LED brightness. You can try them live at the top of this page.</figcaption>
+                    </figure>
+                    
+                  </li>
+                  <li>
+                    <p><strong>Giving the lights their own board.</strong></p>
+<ul class="did">
+                  <li>Moved the NeoPixel control onto an Adafruit Sparkle Motion Mini running CircuitPython.</li>
+                  <li>Python on the main computer sends commands to the board over USB serial, and I debugged that link using non-blocking reads over usb_cdc.</li>
+                  <li>When the project wrapped, wrote a guide for future lab members covering the full project arc, setup steps, and known issues.</li>
+                </ul>
+                    <figure>
+                      <img src="assets/img/hive-whiteboard.jpg" alt="Whiteboard sketch: a main computer running Python connects over USB serial to a Sparkle Motion board for animation control, which drives a NeoPixel strip; pyserial is written below" width="1400" height="682" loading="lazy">
+                      <figcaption>The plan on our lab whiteboard: Python on the main computer talks to the Sparkle Motion over USB serial with pyserial, and the board runs the animations on the NeoPixels.</figcaption>
+                    </figure>
+                  </li>
+                </ol>
+              </div>
+              <dl class="facts">
+                <dt>Role</dt><dd>Undergraduate researcher in the HIVE Lab, advised by Dr. Patrick Martin</dd>
+                <dt>When</dt><dd>Spring 2024 to Spring 2026</dd>
+                <dt>Built with</dt><dd>Rhino 8, 3D printing, soldering, ROS2 (Python), iRobot Create 3, NeoPixels, CircuitPython, Adafruit Sparkle Motion Mini, Zenoh, NumPy</dd>
+                <dt>Status</dt><dd>Complete, documented for the next students</dd>
+                <dt>Next</dt><dd>In Spring 2027 I plan to run a small study of whether people read each light pattern the way we intend.</dd>
+                <dt>Built on</dt><dd><a href="https://doi.org/10.1007/s12369-017-0431-x">Baraka and Veloso (2018)</a> and <a href="https://doi.org/10.1145/3570732">Bacula et al. (2023)</a>, among other work on expressive robot lights</dd>
+              </dl>
+            </div>
+
+          </div>
+        </article>
+
+        <article class="proj proj-l" id="interconnected" data-short="Interconnected" data-icon="i-film">
+          <div class="proj-strip">
+            <svg class="ico16" aria-hidden="true"><use href="#i-film"/></svg>
+            <span class="fname">interconnected_performance.mp4</span>
+            <span class="kind">Performance</span>
+          </div>
+          <div class="proj-body proj-split proj-split-ss">
+            <div class="slideshow" data-label="Interconnected pictures and video" data-ratio="4/3">
+            <figure class="video">
+              <button type="button" class="yt" data-yt="ZWdUI5ZLimA" aria-label="Play the Interconnected performance video (loads YouTube)">
+                <img src="https://i.ytimg.com/vi/ZWdUI5ZLimA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+                <span class="yt-play" aria-hidden="true"></span>
+                <span class="yt-note">Play video (loads YouTube)</span>
+              </button>
+              <figcaption>The full performance (plays from YouTube)</figcaption>
+            </figure>
+              <figure><img src="assets/img/ic-wristband.jpg" alt="A dancer's wristband: an Adafruit Circuit Playground board with glowing blue LEDs set in an orange ring" width="696" height="994" loading="lazy"><figcaption>One of the dancers&rsquo; light-up wristbands, built around a Circuit Playground board</figcaption></figure>
+              <figure><img src="assets/img/ic-light-trails.jpg" alt="Long-exposure photo of the performance: glowing blue, pink, and green light trails curving through a dark room" width="706" height="994" loading="lazy"><figcaption>Light trails from the performance, caught in a long exposure</figcaption></figure>
+              <figure><img src="assets/img/fan-circuit.jpg" alt="Three NeoPixel LEDs wired and soldered to a small QT Py controller board on a yellow half-circle fan prototype" width="696" height="1047" loading="lazy"><figcaption>NeoPixels I wired and soldered to a QT Py controller inside a prototype fan</figcaption></figure>
+            </div>
+            <div class="proj-text">
+              <h3>Interconnected, a dance for people and robots</h3>
+              <p class="lede">An improvisational dance performance where humans and robots are choreographed together in real time.</p>
+              <div class="prose">
+                <ul class="did">
+                  <li>Helped develop the robotics algorithms and wearable computing systems behind the live choreography, with Dr. Patrick Martin and fellow student Jordan Attys.</li>
+                  <li>Made light-up wristbands for the dancers around Adafruit Circuit Playground boards.</li>
+                  <li>Designed the robots&rsquo; light-up gripper fans, with NeoPixel LEDs I wired and soldered to a QT Py controller inside each fan.</li>
+                  <li>There was no second take, so all of it had to work live with dancers moving close to the robots.</li>
+                </ul>
+                <p><a href="https://spiderinsider.richmond.edu/accomplishments/article/-/26294/martin-and-students-innovate-with-dancing-robots.html">Read the University of Richmond feature on the project</a></p>
+              </div>
+              <dl class="facts">
+                <dt>Role</dt><dd>Designer of the gripper fans and wearables, and co-developer of the robotics algorithms, with Dr. Patrick Martin and Jordan Attys</dd>
+                <dt>When</dt><dd>2025</dd>
+                <dt>Status</dt><dd>Complete, performed live</dd>
+              </dl>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj proj-m" id="guesswhat" data-short="Guess What?" data-icon="i-puzzle">
+          <div class="proj-strip">
+            <svg class="ico16" aria-hidden="true"><use href="#i-puzzle"/></svg>
+            <span class="fname">guess_what.html</span>
+            <span class="kind">Undergraduate research</span>
+          </div>
+          <div class="proj-body proj-split">
+            <figure>
+              <img src="assets/img/guess-what.jpg" alt="Guess What? setup screen for choosing two to four players and entering names" width="640" height="670" loading="lazy">
+            </figure>
+            <div>
+              <h3>Guess What? A party game about meaning</h3>
+              <p class="lede">A multiplayer party game I&rsquo;m building as undergraduate research in AI game development.</p>
+              <div class="prose">
+                <p>Each player types a prompt, and an AI picks matching pictures from a large image dataset. The other players guess the original prompt from the pictures, and guesses are scored by vector similarity, so the guess closest in meaning wins the most points.</p>
+              </div>
+              <dl class="facts">
+                <dt>Role</dt><dd>Undergraduate researcher and solo developer, advised by Dr. M Charity</dd>
+                <dt>When</dt><dd>Spring 2026 to now</dd>
+                <dt>Built with</dt><dd>HTML, CSS, JavaScript, image retrieval, vector similarity scoring</dd>
+                <dt>Status</dt><dd>In progress, continuing in Spring 2027 with the goal of publishing a paper. Multiplayer for up to four players is still being built.</dd>
+                <dt>Links</dt><dd><a href="https://github.com/okmissty/GuessWhat-">Public preview repo</a> (the main repo stays private during the research)</dd>
+              </dl>
+            </div>
+          </div>
+        </article>
+
+        </div>
+      </section>
+
+      <section class="cat spy" id="cat-learning" data-path="Learning_and_teaching" data-name="Learning and teaching" aria-labelledby="h-learning">
+        <h2 class="section-head" id="h-learning"><svg class="ico16" aria-hidden="true"><use href="#i-folder"/></svg>Learning and teaching</h2>
+        <div class="projects">
+        <article class="proj proj-l" id="dresscode" data-short="Dresscode" data-icon="i-hanger">
+          <div class="proj-strip">
+            <svg class="ico16" aria-hidden="true"><use href="#i-hanger"/></svg>
+            <span class="fname">dresscode.html</span>
+            <span class="kind">Learning tool</span>
+          </div>
+          <div class="proj-body proj-split proj-split-ss">
+            <div class="slideshow" data-label="Dresscode screenshots" data-ratio="16/10">
+              <figure>
+              <img src="assets/img/dresscode-lesson.jpg" alt="Dresscode Style Stories: the code const accessory = &quot;bow&quot; was run, and the hand-drawn character now wears a pink bow" width="1400" height="742" loading="lazy">
+              <figcaption>Chapter 1 of Style Stories. Declaring a variable with the value &ldquo;bow&rdquo; and running it puts the bow on the character.</figcaption>
+            </figure>
+              <figure><img src="assets/img/dresscode-studio.jpg" alt="Dresscode Style Studio: a hand-drawn character in the fitting room next to a wardrobe of tops to try on" width="1000" height="565" loading="lazy"><figcaption>Style Studio freeplay, where players mix and match outfits</figcaption></figure>
+              <figure><img src="assets/img/dresscode-title.jpg" alt="Hand-drawn Dresscode title screen with pastel ribbons around a heart and a Start button" width="1200" height="900" loading="lazy"><figcaption>Title screen, drawn by me</figcaption></figure>
+            </div>
+            <div class="proj-text">
+              <h3>Dresscode, a dress-up game that teaches code</h3>
+              <p class="lede">A web game that teaches the fundamentals of programming to younger players, with a focus on getting more girls interested in coding.</p>
+              <div class="prose">
+                <ul class="did">
+                  <li>Style Stories: each chapter pairs an outfit brief with a short JavaScript lesson. The three chapters so far cover strings, arrays, and conditionals.</li>
+                  <li>Style Studio: a free-play mode with a lookbook for saving outfits, and a &ldquo;Peek at the code&rdquo; panel that shows the current outfit as a JavaScript object.</li>
+                  <li>Drew the original character, clothing, and title art myself.</li>
+                  <li>No appearance-based scoring, so body type and skin tone never affect progress.</li>
+                  <li>Works with touch, keyboard, and mouse, with settings for higher contrast, larger text, and reduced motion.</li>
+                </ul>
+              </div>
+              <dl class="facts">
+                <dt>Role</dt><dd>Solo: design, illustration, and code</dd>
+                <dt>When</dt><dd>Senior year of high school to now</dd>
+                <dt>Built with</dt><dd>HTML, CSS, and JavaScript with no dependencies</dd>
+                <dt>Status</dt><dd>In progress</dd>
+                <dt>Links</dt><dd><a href="https://github.com/okmissty/Dresscode">Source on GitHub</a></dd>
+              </dl>
+            </div>
+          </div>
+          <details class="proj-play">
+            <summary><span class="pp-arrow" aria-hidden="true"></span>Try the Dresscode playground</summary>
+            <figure class="toywin" aria-labelledby="dc-play-cap">
+              <div class="mini-title"><svg class="ico16" aria-hidden="true"><use href="#i-hanger"/></svg><span>dresscode_playground.js</span></div>
+              <div class="toy-body dc-play">
+                <div class="dc-stage">
+                  <canvas id="dc-canvas" width="456" height="1132" role="img" aria-label="The Dresscode character, dressed by the code"></canvas>
+                </div>
+                <div class="dc-editor">
+                  <label for="dc-code" class="toy-label">Change a value, then press Run</label>
+                  <textarea id="dc-code" spellcheck="false" autocomplete="off" autocapitalize="off" rows="7">const skin = "original";
+const hair = "swoop";
+const top = "tee";
+const topColor = "original";
+const bottom = "shorts";
+const shoes = "boots";
+const accessory = "bow";</textarea>
+                  <div class="toy-row">
+                    <button type="button" class="xp-btn" id="dc-run">Run</button>
+                    <button type="button" class="xp-btn" id="dc-shuffle">Surprise me</button>
+                    <button type="button" class="xp-btn" id="dc-reset">Reset code</button>
+                    <span class="toy-hint">Ctrl+Enter also runs it</span>
+                  </div>
+                  <p class="dc-status" id="dc-status" role="status" aria-live="polite"></p>
+                  <details class="dc-wardrobe">
+                    <summary>What can she wear?</summary>
+                    <dl>
+                      <dt>skin</dt><dd>"original", "warm", "olive"</dd>
+                      <dt>hair</dt><dd>"swoop", "bob"</dd>
+                      <dt>top</dt><dd>"tee", "blouse", "cardigan"</dd>
+                      <dt>topColor</dt><dd>"original", "rose", "sage", "lavender", "sky", "butter", or a hex code such as "#e8a0b0"</dd>
+                      <dt>bottom</dt><dd>"shorts", "skirt"</dd>
+                      <dt>shoes</dt><dd>"boots", "flats"</dd>
+                      <dt>accessory</dt><dd>"bow", "necklace"</dd>
+                    </dl>
+                    <p>Everything except skin can also be "none".</p>
+                  </details>
+                </div>
+              </div>
+              <figcaption id="dc-play-cap">A small playground built from Dresscode&rsquo;s art and wardrobe. The outfit is plain JavaScript, so changing a string changes what she wears, the same idea as the first chapter of Style Stories.</figcaption>
+            </figure>
+          </details>
+        </article>
+
+        <article class="proj proj-m teach" id="teaching" data-short="Teaching and community" data-icon="i-people">
+          <div class="proj-strip">
+            <svg class="ico16" aria-hidden="true"><use href="#i-people"/></svg>
+            <span class="fname">community.txt</span>
+            <span class="kind">Leadership and volunteering</span>
+          </div>
+          <div class="proj-body">
+            <h3>Teaching and community</h3>
+            <div class="teach-grid">
+          <figure>
+            <img src="assets/img/science-explorers.jpg" alt="Tyeon with fellow UR Science Explorers volunteers outside St. Andrew's School" width="1100" height="619" loading="lazy">
+            <figcaption>With fellow UR Science Explorers volunteers. <a href="https://engage.richmond.edu/features/article/-/28195/sharing-science.html">Read the feature</a></figcaption>
+          </figure>
+          <ul class="teach-list">
+            <li><strong>President of Girls Who Code and ACM</strong> at the University of Richmond (2025 to 2026). I planned and ran 15+ events across the school year.</li>
+            <li><strong>UR Science Explorers.</strong> Hands-on experiments with K-5 students at St. Andrew&rsquo;s School, like spaghetti-and-marshmallow towers, paper roller coasters, and balloon-powered cars.</li>
+            <li><strong>CodeRVA tech support.</strong> 70+ volunteer hours keeping student devices and classroom tech running.</li>
+          </ul>
+        </div>
+            <dl class="facts facts-wide">
+            </dl>
+          </div>
+        </article>
+
+        </div>
+      </section>
+
+      <section class="cat spy" id="cat-games" data-path="Games" data-name="Games" aria-labelledby="h-games">
+        <h2 class="section-head" id="h-games"><svg class="ico16" aria-hidden="true"><use href="#i-folder"/></svg>Games</h2>
+        <div class="projects">
+        <article class="proj proj-m" id="unhinged" data-short="Unhinged" data-icon="i-heart">
+          <div class="proj-strip">
+            <svg class="ico16" aria-hidden="true"><use href="#i-heart"/></svg>
+            <span class="fname">unhinged.html</span>
+            <span class="kind">Game</span>
+          </div>
+          <div class="proj-body proj-split proj-split-ss">
+            <div class="slideshow" data-label="Unhinged pictures" data-ratio="16/10">
+              <figure>
+                <a href="https://missty.itch.io/unhinged"><img src="assets/img/unhinged.jpg" alt="Unhinged cover art: the hand-drawn title in pink over a dark room with a glowing computer and a lamp on a desk" width="315" height="250" loading="lazy"></a>
+                <figcaption>Cover art, drawn by me</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/img/unhinged-showcase.jpg" alt="Unhinged's title screen projected on a lecture hall screen while two hosts present it at the game jam showcase" width="1400" height="1050" loading="lazy">
+                <figcaption>Unhinged on the big screen at the JamBurgh 2026 showcase</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/img/unhinged-awards.jpg" alt="Three 3D-printed burger trophies labeled JamBurgh 2026: Best Use of Theme, Best Narrative, and Best Gameplay" width="1200" height="558" loading="lazy">
+                <figcaption>The three JamBurgh 2026 awards Unhinged won</figcaption>
+              </figure>
+            </div>
+            <div class="proj-text">
+              <h3>Unhinged, a dating app with a rising body count</h3>
+              <p class="lede">A comedy visual novel I made solo in two weeks for JamBurgh 2026, the University of Edinburgh game development society&rsquo;s game jam. The theme was superstition, and it won Best Use of Theme, Best Narrative, and Best Gameplay.</p>
+              <div class="prose">
+                <p>You play a new monster hunter working undercover on Unhinged, a dating app with a rising body count. Three of your five matches are monsters, and the other two are just very superstitious people. You test each date with old superstitions, take notes, and have to prove what they are before the check comes.</p>
+                <ul class="did">
+                  <li>Wrote, drew, and coded the whole game in HTML, CSS, and JavaScript.</li>
+                  <li>The music and sound effects are CC0 tracks from OpenGameArt.</li>
+                  <li>It&rsquo;s a jam build, so some characters still have placeholder art and several mechanics I planned didn&rsquo;t make it in.</li>
+                </ul>
+              </div>
+              <dl class="facts">
+                <dt>Role</dt><dd>Solo: writing, art, and code</dd>
+                <dt>When</dt><dd>November 2026, made in two weeks</dd>
+                <dt>Built with</dt><dd>HTML, CSS, and JavaScript</dd>
+                <dt>Status</dt><dd>Released as a jam build, playable in the browser</dd>
+                <dt>Awards</dt><dd>JamBurgh 2026: Best Use of Theme, Best Narrative, and Best Gameplay</dd>
+                <dt>Links</dt><dd><a href="https://missty.itch.io/unhinged">Play on itch.io</a></dd>
+              </dl>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj proj-m" id="deathrunners" data-short="Deathrunners" data-icon="i-pad">
+          <div class="proj-strip">
+            <svg class="ico16" aria-hidden="true"><use href="#i-pad"/></svg>
+            <span class="fname">deathrunners.exe</span>
+            <span class="kind">Game</span>
+          </div>
+          <div class="proj-body proj-split proj-split-ss proj-split-r">
+            <div class="proj-text">
+              <h3>Deathrunners, and what playtesters taught us</h3>
+              <p class="lede">A 2D multiplayer side-scroller for two to four players. One player becomes Death and spawns traps while the survivors manage health and hunger and race to the goal.</p>
+              <div class="prose">
+                <ul class="did">
+                  <li>Ran prototype playtests with four players and collected written surveys, then surveyed testers again on the final version.</li>
+                  <li>One tester asked for clear Host and Join buttons and a way to see who was connected, which is how the final lobby works.</li>
+                  <li>Another pointed out that a fast hunger drain pushed players to stand still in a game about running.</li>
+                  <li>Final-version testers rated it 3 to 4 out of 5. One found playing as a survivor more fun than playing as Death, partly because Death couldn&rsquo;t tell when a trap had landed.</li>
+                  <li>Composed the music. The sprites and tiles come from an itch.io asset pack.</li>
+                </ul>
+              </div>
+              <dl class="facts">
+                <dt>Role</dt><dd>Co-developer and composer, with Andy Quach and Claire Wu</dd>
+                <dt>When</dt><dd>Fall 2025, Software Systems final project</dd>
+                <dt>Built with</dt><dd>Godot 4.3, GDScript, C++ (GDExtension)</dd>
+                <dt>Status</dt><dd>In progress, playable prototype</dd>
+                <dt>Links</dt><dd><a href="https://github.com/okmissty/Deathrunners">Source on GitHub</a></dd>
+              </dl>
+            </div>
+            <div class="slideshow" data-label="Deathrunners screenshots" data-ratio="16/9">
+              <figure>
+              <img src="assets/img/deathrunners-4p.jpg" alt="Four Deathrunners game windows side by side during a four-player networked session" width="1400" height="742" loading="lazy">
+              <figcaption>A four-player test session over the network. Dead players come back as ghosts who can spectate.</figcaption>
+            </figure>
+              <figure><img src="assets/img/deathrunners-menu.jpg" alt="Deathrunners main menu over a jungle background with buttons to host or join a game" width="1200" height="662" loading="lazy"><figcaption>The main menu, where players host or join a game</figcaption></figure>
+            </div>
+          </div>
+        </article>
+
+        </div>
+      </section>
+
+      <section class="cat spy" id="cat-creative" data-path="Sound_and_art" data-name="Sound and art" aria-labelledby="h-creative">
+        <h2 class="section-head" id="h-creative"><svg class="ico16" aria-hidden="true"><use href="#i-folder"/></svg>Sound and art</h2>
+        <div class="projects">
+        <article class="proj proj-m" id="music" data-short="Music I compose" data-icon="i-note">
+          <div class="proj-strip">
+            <svg class="ico16" aria-hidden="true"><use href="#i-note"/></svg>
+            <span class="fname">tyetunes.wpl</span>
+            <span class="kind">Music</span>
+          </div>
+          <div class="proj-body proj-split proj-split-r">
+            <div>
+              <h3>Music I compose</h3>
+              <p class="lede">I started making music by writing it in Python with EarSketch. After 2024 I switched to Ableton and FL Studio, which I use to compose for my own games.</p>
+              <div class="prose">
+                <p>Marmalade and SolarJam won first place, by faculty vote, at a 2021 high school competition. The Deathrunners track is from the soundtrack I composed for that game. I&rsquo;ve also taken a computer music class.</p>
+              </div>
+              <dl class="facts">
+                <dt>Role</dt><dd>Composer</dd>
+                <dt>When</dt><dd>2021 to now</dd>
+                <dt>Built with</dt><dd>EarSketch (Python) from 2021 to 2024, then Ableton and FL Studio</dd>
+                <dt>Status</dt><dd>Ongoing</dd>
+              </dl>
+            </div>
+            <div class="player" aria-label="Music player">
+              <div class="player-screen">
+                <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="np"><span id="np-title">Pick a track</span><span id="np-meta">4 tracks</span></div>
+              </div>
+              <ol class="playlist">
+                <li><button type="button" data-src="assets/audio/deathrunners-track.mp3" data-title="Deathrunners track" data-meta="2:15, game soundtrack"><span>Deathrunners track</span><span class="pl-meta">2:15</span></button></li>
+                <li><button type="button" data-earsketch="hP-bpLOzr-XG9wZWSTosGw" data-title="Marmalade" data-meta="EarSketch, 1st place 2021"><span>Marmalade</span><span class="pl-meta">1st place, 2021</span></button></li>
+                <li><button type="button" data-earsketch="UPixan2njk6qIdx8eU5Sog" data-title="SolarJam" data-meta="EarSketch, 1st place 2021"><span>SolarJam</span><span class="pl-meta">1st place, 2021</span></button></li>
+                <li><button type="button" data-earsketch="VW4vR3tabG6qGeB4R99ADg" data-title="Back in the Day" data-meta="EarSketch, 2024"><span>Back in the Day</span><span class="pl-meta">2024</span></button></li>
+              </ol>
+              <audio id="audio" preload="none" controls hidden></audio>
+              <div class="es-wrap" id="es-wrap" hidden>
+                <iframe id="es-frame" title="EarSketch player" loading="lazy" allow="autoplay"></iframe>
+                <p class="es-note">EarSketch tracks play inside EarSketch&rsquo;s own player. Press play in the panel above.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj proj-s" id="art" data-short="Things I make by hand" data-icon="i-palette">
+          <div class="proj-strip">
+            <svg class="ico16" aria-hidden="true"><use href="#i-palette"/></svg>
+            <span class="fname">sketchbook</span>
+            <span class="kind">Art</span>
+          </div>
+          <div class="proj-body proj-split proj-split-ss">
+            <div class="slideshow" data-label="Art" data-ratio="4/3">
+              <figure><img src="assets/img/art-kave.jpg" alt="Character sheet for Kave: a colored close-up with heart-shaped sunglasses, a full-body outfit with a red sweater vest and skirt, and a loose pencil sketch of her face" width="336" height="476" loading="lazy"><figcaption>Character sheet for Kave, with an early sketch</figcaption></figure>
+              <figure><img src="assets/img/art-braid.jpg" alt="Pencil sketch of a smiling girl braiding her hair, wearing a ruffled blouse" width="357" height="476" loading="lazy"><figcaption>Pencil sketch, half body</figcaption></figure>
+              <figure><img src="assets/img/art-elf.jpg" alt="Greyscale sketch of an elf with long hair and an earring" width="391" height="475" loading="lazy"><figcaption>Headshot sketch</figcaption></figure>
+              <figure><img src="assets/img/dresscode-title.jpg" alt="Hand-drawn Dresscode title screen with pastel ribbons around a heart and a Start button" width="1200" height="900" loading="lazy"><figcaption>Dresscode title screen</figcaption></figure>
+              <figure><img src="assets/img/dresscode-room.jpg" alt="Hand-drawn pastel bedroom scene with a bed, dresser, plant, and heart mirror" width="1200" height="900" loading="lazy"><figcaption>Dresscode bedroom scene</figcaption></figure>
+              <figure><img src="assets/img/keychain-model.jpg" alt="3D model of a boxy robot keychain with a square head, square body, stick arms and legs, and a loop" width="1100" height="740" loading="lazy"><figcaption>Robot keychain model</figcaption></figure>
+              <figure><img src="assets/img/keychains.jpg" alt="Three red 3D-printed robot keychains on silver key rings and clasps" width="1100" height="740" loading="lazy"><figcaption>The printed keychains I gave out to my lab</figcaption></figure>
+              
+              
+            </div>
+            <div class="proj-text">
+              <h3>Things I make by hand</h3>
+              <p class="lede">I draw characters through illustration commissions, paint sets as a scenic painter for my university&rsquo;s theatre and art department, drew Dresscode&rsquo;s original art by hand, and design small things to 3D print, like robot keychains for my lab.</p>
+              <dl class="facts">
+              </dl>
+            </div>
+          </div>
+        </article>
+
+        </div>
+      </section>
+
+      <section class="cat spy" id="cat-systems" data-path="Interfaces_and_systems" data-name="Interfaces and systems" aria-labelledby="h-systems">
+        <h2 class="section-head" id="h-systems"><svg class="ico16" aria-hidden="true"><use href="#i-folder"/></svg>Interfaces and systems</h2>
+        <div class="projects">
+        <article class="proj proj-m" id="raytracer" data-short="Ray tracer" data-icon="i-bulb">
+          <div class="proj-strip">
+            <svg class="ico16" aria-hidden="true"><use href="#i-bulb"/></svg>
+            <span class="fname">aero_raytracer.exe</span>
+            <span class="kind">Graphics</span>
+          </div>
+          <div class="proj-body proj-split proj-split-ss proj-split-r">
+            <div class="proj-text">
+              <h3>A ray tracer that renders soap bubbles</h3>
+              <p class="lede">A ray tracer I made for Computer Graphics: Rendering at the University of Edinburgh. I gave every scene a Frutiger Aero look, and its standout feature is soap bubbles colored by real thin-film interference.</p>
+              <div class="prose">
+                <ul class="did">
+                  <li>Two renderers that read a subset of the PBRT scene format: a Whitted ray tracer for mirror reflection, glass refraction, and hard shadows, and a distributed ray tracer that adds soft shadows from area lights, depth of field, and light bouncing between surfaces.</li>
+                  <li>Soap bubble color comes from light reflecting off the front and back of a film about a thousandth of a millimetre thick. The renderer calculates it across 81 wavelengths, and gravity thins each bubble toward the top so the bands swirl like real ones.</li>
+                  <li>Checked the colors against a separate calculation, and in a white furnace test, where the bubbles should vanish, they do.</li>
+                </ul>
+                <figure>
+                  <img src="assets/img/rt-filmchart.jpg" alt="Two pairs of rainbow color strips showing soap film colors as thickness increases, each render strip matching a calculated strip below it" width="800" height="170" loading="lazy">
+                  <figcaption>Soap film colors as the film gets thicker, seen straight on (top pair) and at 60&deg; (bottom pair). In each pair my render is on top and a separate calculation is below.</figcaption>
+                </figure>
+                <ul class="did">
+                  <li>Measured against PBRT-v4, the reference renderer: a bounding volume hierarchy made a scene of 50,000 shapes about 1,166 times faster, and importance sampling cut the noise on shiny surfaces by more than 1,000 times at the same render time.</li>
+                  <li>57 automated tests check the output.</li>
+                </ul>
+              </div>
+              <dl class="facts">
+                <dt>Role</dt><dd>Individual project: planning, architecture, technical decisions, and evaluation directed by me.</dd>
+                <dt>When</dt><dd>Fall 2026, University of Edinburgh</dd>
+                <dt>Built with</dt><dd>C++17 (standard library only), multithreaded, PBRT scene format</dd>
+                <dt>AI collaboration</dt><dd>I set the requirements, planned the architecture and evaluation, made the technical decisions, and directed the work. Claude assisted with debugging, implementation support, test development, and render generation; I reviewed, integrated, and validated its contributions.</dd>
+                <dt>Status</dt><dd>Complete</dd>
+              </dl>
+            </div>
+            <div class="slideshow" data-label="Ray tracer renders" data-ratio="4/3">
+              <figure>
+              <img src="assets/img/rt-bubbles.jpg" alt="Iridescent soap bubbles floating over a green meadow under a pale blue sky, with shiny orbs on the grass" width="800" height="600" loading="lazy">
+              <figcaption>Soap bubbles over a meadow, rendered by my ray tracer</figcaption>
+              </figure>
+              <figure><img src="assets/img/rt-desk.jpg" alt="Render of a wooden desk with a water bottle, a glass, a pen, and a spiral notebook" width="800" height="600" loading="lazy"><figcaption>My desk, rebuilt from a photo</figcaption></figure>
+              <figure><img src="assets/img/rt-valley.jpg" alt="A white pavilion in a grassy valley surrounded by hundreds of floating glass and colored orbs" width="800" height="600" loading="lazy"><figcaption>An Aero valley with glass orbs</figcaption></figure>
+              <figure><img src="assets/img/rt-pavilion.jpg" alt="A white columned pavilion with a glass orb on its roof on a green lawn" width="800" height="600" loading="lazy"><figcaption>A pavilion for the camera study</figcaption></figure>
+              <figure><img src="assets/img/rt-pier.jpg" alt="A wooden pier stretching over blue water, lined with lamp posts topped with white orbs" width="800" height="600" loading="lazy"><figcaption>A pier in perspective</figcaption></figure>
+            </div>
+          </div>
+          <details class="proj-play">
+            <summary><span class="pp-arrow" aria-hidden="true"></span>Try the soap film toy</summary>
+            <figure class="toywin" aria-labelledby="film-cap">
+              <div class="mini-title"><svg class="ico16" aria-hidden="true"><use href="#i-bulb"/></svg><span>SoapFilm.exe</span></div>
+              <div class="toy-body film-play">
+                <div class="film-screen">
+                  <canvas id="film-canvas" width="300" height="300" role="img" aria-label="A soap bubble whose colors come from thin-film interference. Drag on it to stir the film."></canvas>
+                </div>
+                <div class="film-controls">
+                  <label class="slider">Film thickness <input type="range" id="film-thick" min="80" max="640" step="10" value="380" aria-describedby="film-nm"></label>
+                  <p class="film-readout"><output id="film-nm" for="film-thick">380 nm</output> at the middle of the bubble</p>
+                  <div class="film-strip">
+                    <canvas id="film-strip" width="560" height="36" aria-hidden="true"></canvas>
+                    <span class="film-marker" id="film-marker" aria-hidden="true"></span>
+                    <div class="film-scale" aria-hidden="true"><span>0 nm</span><span>600</span><span>1200 nm</span></div>
+                  </div>
+                  <div class="toy-row">
+                    <button type="button" class="xp-btn" id="film-stir">Stir</button>
+                    <button type="button" class="xp-btn" id="film-play" aria-pressed="true">Pause</button>
+                  </div>
+                  <p class="toy-note">Drag on the bubble to stir it. Gravity drains the film, so it is thinnest at the top. Slide the thickness down and the top turns black first, the way a real bubble does just before it pops. The colors also shift toward the edge, where you see the film at a steeper angle.</p>
+                </div>
+              </div>
+              <figcaption id="film-cap">The same thin-film physics as my ray tracer, running live: light reflecting off the front and back of the film interferes, so the color depends on how thick the film is and the angle you see it from.</figcaption>
+            </figure>
+          </details>
+        </article>
+
+        <article class="proj proj-s" id="cpu" data-short="MIPS CPU and assembler" data-icon="i-chip">
+          <div class="proj-strip">
+            <svg class="ico16" aria-hidden="true"><use href="#i-chip"/></svg>
+            <span class="fname">mips_cpu.circ</span>
+            <span class="kind">Systems</span>
+          </div>
+          <div class="proj-body proj-split proj-split-ss proj-split-r">
+            <div class="proj-text">
+              <h3>MIPS CPU and assembler, from logic gates up</h3>
+              <div class="prose">
+                <ul class="did">
+                  <li>For a computer architecture course, Andy Quach and I designed a MIPS CPU in Logisim across several checkpoints: the register file, ALU, control unit, and datapath, then memory-mapped I/O and syscalls.</li>
+                  <li>The final build renders images from static memory and runs a calculator program.</li>
+                  <li>To feed it, we wrote an assembler in C++ that turns MIPS assembly into binary, handling labels, branch offsets, and pseudo-instructions.</li>
+                </ul>
+              </div>
+              <dl class="facts">
+                <dt>Role</dt><dd>Co-developer, with Andy Quach</dd>
+                <dt>When</dt><dd>Fall 2025, Computer Architecture course project</dd>
+                <dt>Built with</dt><dd>Logisim, MIPS assembly, C++</dd>
+                <dt>Status</dt><dd>Complete</dd>
+                <dt>Links</dt><dd><a href="https://github.com/okmissty/CPU-Processor">CPU</a>, <a href="https://github.com/okmissty/MIPS-Assembler">Assembler</a></dd>
+              </dl>
+            </div>
+            <div class="slideshow" data-label="CPU pictures" data-ratio="16/10">
+              <figure><img src="assets/img/cpu-render.jpg" alt="Logisim window showing the computer's memory, CPU, keyboard and terminal controllers, and an RGB display filled with a red, yellow, and green gradient drawn from memory" width="1170" height="714" loading="lazy"><figcaption>Our computer in Logisim drawing an image from memory onto the RGB display</figcaption></figure>
+              <figure><img src="assets/img/cpu-datapath.png" alt="Logisim circuit for the CPU datapath: program counter, instruction ROM, control unit, register file, ALU, and the branch and jump logic, labeled Tyeon Ford and Andy Quach" width="1800" height="829" loading="lazy"><figcaption>The CPU&rsquo;s datapath: program counter, instruction memory, control unit, register file, and ALU</figcaption></figure>
+              <figure class="notepad">
+              <div class="mini-title"><svg class="ico16" aria-hidden="true"><use href="#i-doc"/></svg><span>project1.cpp - Notepad</span></div>
+<pre tabindex="0" aria-label="Code excerpt from the assembler"><code><span class="c">// blt $rs, $rt, label -&gt;
+//   slt $at, $rs, $rt; bne $at, $zero, label</span>
+write_binary(encode_Rtype(0, registers[terms[1]],
+    registers[terms[2]], 1, 0, 42), inst_outfile);
+current_instruction++;
+
+string label = terms[3];
+if (instruction_labels.find(label) !=
+        instruction_labels.end()) {
+    int target = instruction_labels[label];
+    int offset = target - (current_instruction + 1);
+    write_binary(encode_Itype(5, 1, 0, offset),
+                 inst_outfile);
+}</code></pre>
+              <figcaption>From our assembler: a <code>blt</code> pseudo-instruction expands into two real instructions, so label addresses have to count it twice.</figcaption>
+            </figure>
+            </div>
+          </div>
+        </article>
+
+        </div>
+      </section>
+
+      <section class="cat spy" id="cat-sketchbook" data-path="Sketchbook" data-name="Sketchbook" aria-labelledby="h-sketchbook">
+        <h2 class="section-head" id="h-sketchbook"><svg class="ico16" aria-hidden="true"><use href="#i-folder"/></svg>Sketchbook</h2>
+        <div class="cat-intro">
+          <p>Small creative coding sketches and interactive experiments that start from something I&rsquo;ve made or love and turn it into a toy you can play with. The <a href="demos/">mini demonstrations index</a> collects the interactive pieces in one place.</p>
+          <p>A lot of my work leans on Frutiger Aero, the glossy 2000s look of blue skies, bubbles, and green fields. I love it because it imagined a future where technology and nature got along. That is the future I want to work toward: technology that is optimistic, playful, and kind to the planet.</p>
+        </div>
+
+        <article class="proj proj-l" id="keychainbots" data-short="Keychain Bots" data-icon="i-bot">
+          <div class="proj-strip">
+            <svg class="ico16" aria-hidden="true"><use href="#i-bot"/></svg>
+            <span class="fname">keychain_bots.js</span>
+            <span class="kind">Creative coding</span>
+          </div>
+          <div class="proj-body">
+            <h3>Keychain Bots</h3>
+            <p class="lede">A small creative-coding experiment based on the keychains I 3D printed for my lab. The bots use light, movement, and simple facial expressions to communicate different states. I built the first version to connect my robotics and illustration interests, and I am refining the character artwork and interaction design.</p>
+            <figure class="toywin botwin" aria-labelledby="bots-cap">
+              <div class="mini-title"><svg class="ico16" aria-hidden="true"><use href="#i-bot"/></svg><span>KeychainBots.exe</span></div>
+              <div class="bots-stage">
+                <svg id="bots" viewBox="0 0 900 430" role="group" aria-label="A rack of keychain robots"></svg>
+              </div>
+              <div class="bots-controls">
+                <div class="sticker-sheet" id="sticker-sheet" role="group" aria-labelledby="sticker-label">
+                  <p class="toy-label" id="sticker-label">Feeling stickers: drag one onto a bot, or select a bot and press a sticker</p>
+                  <div class="stickers" id="stickers"></div>
+                </div>
+                <div class="toy-row">
+                  <button type="button" class="xp-btn" id="bots-new">Build a new bot</button>
+                  <button type="button" class="xp-btn" id="bots-play" aria-pressed="true">Pause</button>
+                  <span class="toy-hint" id="bots-sel"></span>
+                </div>
+                <p class="sr-only" id="bots-status" role="status" aria-live="polite"></p>
+              </div>
+              <figcaption id="bots-cap">Grab a bot to swing it, or poke it to see how it reacts. Each feeling has its own color, waveform, and way of moving: scared bots lean away from your pointer and excited ones lean in. Build a new bot to replace the one you selected.</figcaption>
+            </figure>
+            <dl class="facts facts-wide">
+              <dt>Role</dt><dd>Concept, design, and implementation</dd>
+              <dt>When</dt><dd>December 2026</dd>
+              <dt>Built with</dt><dd>JavaScript and SVG, no libraries</dd>
+              <dt>Status</dt><dd>In progress: refining the character artwork and interactions</dd>
+            </dl>
+          </div>
+        </article>
+      </section>
+
+      <!-- ============ HONORS ============ -->
+      <section class="honors spy" id="honors" data-path="Honors_and_awards" data-name="Honors and awards" aria-labelledby="honors-head">
+        <h2 class="section-head" id="honors-head">Honors and awards</h2>
+        <ul class="honor-list">
+          <li><svg class="ico16" aria-hidden="true"><use href="#i-trophy"/></svg><span class="h-main"><strong>Best Use of Theme, Best Narrative, and Best Gameplay</strong><span>JamBurgh 2026, University of Edinburgh game development society, for my game Unhinged</span></span><span class="h-year">2026</span></li>
+          <li><svg class="ico16" aria-hidden="true"><use href="#i-trophy"/></svg><span class="h-main"><strong>Dr. B. Lewis Barnett III Outstanding Service Award</strong><span>University of Richmond, Department of Computer Science</span></span><span class="h-year">2026</span></li>
+          <li><svg class="ico16" aria-hidden="true"><use href="#i-trophy"/></svg><span class="h-main"><strong>Dean&rsquo;s List</strong><span>Westhampton College, University of Richmond, Fall 2025</span></span><span class="h-year">2025</span></li>
+          <li><svg class="ico16" aria-hidden="true"><use href="#i-trophy"/></svg><span class="h-main"><strong>CAPWIC Scholarship</strong><span>ACM Capital Region Celebration of Women in Computing</span></span><span class="h-year">2025</span></li>
+          <li><svg class="ico16" aria-hidden="true"><use href="#i-trophy"/></svg><span class="h-main"><strong>NCWIT Aspirations in Computing, National Honorable Mention</strong><span>National Center for Women &amp; Information Technology</span></span><span class="h-year">2023</span></li>
+          <li><svg class="ico16" aria-hidden="true"><use href="#i-trophy"/></svg><span class="h-main"><strong>NCWIT Aspirations in Computing, Virginia Affiliate Award</strong><span>National Center for Women &amp; Information Technology</span></span><span class="h-year">2023</span></li>
+          <li><svg class="ico16" aria-hidden="true"><use href="#i-trophy"/></svg><span class="h-main"><strong>Virginia Governor&rsquo;s Scholar Medallion</strong><span>Commonwealth of Virginia</span></span><span class="h-year">2023</span></li>
+          <li><svg class="ico16" aria-hidden="true"><use href="#i-trophy"/></svg><span class="h-main"><strong>First place, faculty vote</strong><span>2021 high school competition, for my EarSketch tracks Marmalade and SolarJam</span></span><span class="h-year">2021</span></li>
+          <li><svg class="ico16" aria-hidden="true"><use href="#i-trophy"/></svg><span class="h-main"><strong>Student of the Month</strong><span>CodeRVA Regional High School, January 2020</span></span><span class="h-year">2020</span></li>
+        </ul>
+      </section>
+
+      <!-- ============ INDEX ============ -->
+      <section class="allfiles spy" id="all-files" data-path="All_files" data-name="All files" aria-labelledby="index-head">
+        <div class="index-head">
+          <h2 class="section-head" id="index-head">All files</h2>
+          <div class="view-toggle" role="group" aria-label="View">
+            <button type="button" data-view="details" aria-pressed="true">Details</button>
+            <button type="button" data-view="thumbs" aria-pressed="false">Thumbnails</button>
+          </div>
+        </div>
+        <p class="index-intro">Everything I&rsquo;ve made or worked on, including the featured projects above. It&rsquo;s grouped by type, and you can select a column heading to sort another way.</p>
+
+        <div class="details" id="details">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col" aria-sort="none"><button type="button" data-sort="name">Name</button></th>
+                <th scope="col" aria-sort="ascending"><button type="button" data-sort="type">Type</button></th>
+              </tr>
+            </thead>
+            <tbody id="index-body">
+              <tr data-thumb="assets/img/rt-bubbles.jpg" data-icon="i-bulb"><td><a href="#raytracer"><svg class="ico16" aria-hidden="true"><use href="#i-bulb"/></svg>Ray tracer with soap bubbles</a></td><td>Graphics</td></tr>
+              <tr data-thumb="assets/img/fan-prototype.jpg" data-icon="i-ring"><td><a href="#light"><svg class="ico16" aria-hidden="true"><use href="#i-ring"/></svg>Robots that speak in light</a></td><td>Undergraduate research</td></tr>
+              <tr data-thumb="https://i.ytimg.com/vi/ZWdUI5ZLimA/mqdefault.jpg" data-icon="i-film"><td><a href="#interconnected"><svg class="ico16" aria-hidden="true"><use href="#i-film"/></svg>Interconnected</a></td><td>Performance</td></tr>
+              <tr data-thumb="assets/img/guess-what.jpg" data-icon="i-puzzle"><td><a href="#guesswhat"><svg class="ico16" aria-hidden="true"><use href="#i-puzzle"/></svg>Guess What?</a></td><td>Undergraduate research</td></tr>
+              <tr data-thumb="assets/img/bots-thumb.jpg" data-icon="i-bot"><td><a href="#keychainbots"><svg class="ico16" aria-hidden="true"><use href="#i-bot"/></svg>Keychain Bots</a></td><td>Creative coding</td></tr>
+              <tr data-thumb="assets/img/dresscode-title.jpg" data-icon="i-hanger"><td><a href="#dresscode"><svg class="ico16" aria-hidden="true"><use href="#i-hanger"/></svg>Dresscode</a></td><td>Learning tool</td></tr>
+              <tr data-thumb="assets/img/unhinged.jpg" data-icon="i-heart"><td><a href="#unhinged"><svg class="ico16" aria-hidden="true"><use href="#i-heart"/></svg>Unhinged</a></td><td>Game</td></tr>
+              <tr data-thumb="assets/img/deathrunners-menu.jpg" data-icon="i-pad"><td><a href="#deathrunners"><svg class="ico16" aria-hidden="true"><use href="#i-pad"/></svg>Deathrunners</a></td><td>Game</td></tr>
+              <tr data-thumb="assets/img/hyperfreeze.jpg" data-icon="i-pad"><td><a href="https://github.com/okmissty/Hyperfreeze"><svg class="ico16" aria-hidden="true"><use href="#i-pad"/></svg>Hyperfreeze</a></td><td>Game</td></tr>
+              <tr data-thumb="assets/img/music-thumb.jpg" data-icon="i-note"><td><a href="#music"><svg class="ico16" aria-hidden="true"><use href="#i-note"/></svg>Music I compose</a></td><td>Music</td></tr>
+              <tr data-thumb="assets/img/tyeonos.jpg" data-icon="i-monitor"><td><a href="https://tyeon.netlify.app/"><svg class="ico16" aria-hidden="true"><use href="#i-monitor"/></svg>TyeonOS</a></td><td>Website</td></tr>
+              <tr data-thumb="assets/img/openfleur.jpg" data-icon="i-globe"><td><a href="https://openfleur.co/"><svg class="ico16" aria-hidden="true"><use href="#i-globe"/></svg>Open Fleur site remodel, freelance</a></td><td>Website</td></tr>
+              <tr data-thumb="assets/img/honnibear.jpg" data-icon="i-globe"><td><a href="https://github.com/okmissty/Honnibear_Website"><svg class="ico16" aria-hidden="true"><use href="#i-globe"/></svg>Honnibear storefront</a></td><td>Website</td></tr>
+              <tr data-thumb="assets/img/cpu-render.jpg" data-icon="i-chip"><td><a href="#cpu"><svg class="ico16" aria-hidden="true"><use href="#i-chip"/></svg>MIPS CPU and assembler</a></td><td>Systems</td></tr>
+              <tr data-thumb="assets/img/blackmail.jpg" data-icon="i-trophy"><td><a href="https://devpost.com/software/blackmail"><svg class="ico16" aria-hidden="true"><use href="#i-trophy"/></svg>BlackMail, Edinburgh AI Hackathon</a></td><td>Hackathon</td></tr>
+              <tr data-thumb="assets/img/qrt-thumb.jpg" data-icon="i-trophy"><td><a href="https://github.com/okmissty/QRT-Hackathon"><svg class="ico16" aria-hidden="true"><use href="#i-trophy"/></svg>QRT x CompSoc Hackathon</a></td><td>Hackathon</td></tr>
+              <tr data-thumb="assets/img/science-explorers.jpg" data-icon="i-people"><td><a href="#teaching"><svg class="ico16" aria-hidden="true"><use href="#i-people"/></svg>President, Girls Who Code and ACM</a></td><td>Leadership</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="thumbs" id="thumbs" hidden></ul>
+      </section>
+
+      <p class="signoff">Thanks for reading. You can reach me at <a href="mailto:tyeondford9@gmail.com">tyeondford9@gmail.com</a>.</p>
+    </main>
+  </div>
+
+  <footer class="statusbar">
+    <span id="sb-count"></span>
+    <span id="sb-where">MIT_Portfolio</span>
+    <span class="sb-right">Updated December 2026</span>
+  </footer>
+</div>
+</div>
+
+<!-- ============ TASKBAR ============ -->
+<nav class="taskbar" aria-label="Taskbar">
+  <button type="button" class="start" id="start-btn" aria-expanded="false" aria-controls="start-menu">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-ring"/></svg>
+    <span>start</span>
+  </button>
+  <a class="task" href="#main"><svg class="ico16" aria-hidden="true"><use href="#i-folder"/></svg><span>MIT_Portfolio</span></a>
+  <div class="tray">
+    <span class="tray-led" id="tray-led" aria-hidden="true"></span>
+    <span id="clock" aria-hidden="true"></span>
+  </div>
+</nav>
+
+<div class="startmenu" id="start-menu" hidden>
+  <div class="sm-head">
+    <img src="assets/img/photo.jpg" alt="" width="48" height="48">
+    <span>Tyeon Ford</span>
+  </div>
+  <div class="sm-cols">
+    <nav class="sm-left" aria-label="Sections">
+      <ul id="sm-sections"></ul>
+    </nav>
+    <ul class="sm-right">
+      <li><a href="assets/Tyeon_Ford_Resume.pdf"><svg class="ico16" aria-hidden="true"><use href="#i-doc"/></svg>Resume (PDF)</a></li>
+      <li><a href="https://github.com/okmissty"><svg class="ico16" aria-hidden="true"><use href="#i-globe"/></svg>GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/fordtyeon/"><svg class="ico16" aria-hidden="true"><use href="#i-globe"/></svg>LinkedIn</a></li>
+      <li><a href="mailto:tyeondford9@gmail.com"><svg class="ico16" aria-hidden="true"><use href="#i-mail"/></svg>Email me</a></li>
+      <li><a href="https://tyeon.netlify.app/"><svg class="ico16" aria-hidden="true"><use href="#i-monitor"/></svg>Full TyeonOS desktop</a></li>
+    </ul>
+  </div>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

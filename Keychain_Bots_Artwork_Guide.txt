@@ -1,0 +1,42 @@
+KEYCHAIN BOTS — WHAT TO DRAW
+
+GOAL
+Create three original character designs based on the small 3D-printed keychains in assets/img/keychains.jpg. Keep the same basic construction so the existing swing, arm, leg, face, and chest-light behavior can be reused. The personality should come from small silhouette and surface details, not from adding lots of parts.
+
+CANVAS AND EXPORT
+- Preferred: SVG, viewBox="0 0 180 240" (180 x 240 design units), transparent background.
+- Raster alternative: 720 x 960 px while drawing (4x); export at 360 x 480 px (2x) with transparency.
+- Centerline: x = 90. Keep the bot centered on this line.
+- The bot hangs from a pivot above the body. Keep all artwork within x = 12..168 and y = 8..228 so it has room to swing.
+- Use a slightly imperfect hand-drawn outline if that matches your illustration style. The current demo uses dark charcoal outlines and a light body; the chest light supplies the strongest color accent. You can introduce your own palette, but keep good contrast at small size.
+
+DRAW ONE BOT FIRST — THESE ARE THE PARTS AND POSITIONS
+1. Keyring connector: a small loop centered at (90, 34), approximately 18 x 16 units (x=81..99, y=26..42). Include the hole. The rack hook and paper name label are part of the interface; do not draw them.
+2. Head / upper block: about 90 x 70 units (x=45..135, y=40..110). Use the square upper block from your physical keychains as the reference. Keep the face area clear around x=60..120, y=53..98. The demo currently draws the six faces in code, so do not draw eyes or a mouth in the base artwork yet.
+3. Neck / connector: a short centered bridge between head and torso, roughly 6..10 units wide around x=85..95 and y=106..116. It can be a small gap, neck, or pair of narrow brackets.
+4. Torso / lower block: about 82 x 72 units (x=49..131, y=108..180). This can be slightly narrower than the head, like the physical print. Leave the chest-light area open: a centered 28 x 28-unit zone around x=76..104, y=130..158. Draw a bezel or border around it, but no solid fill; the code supplies the colored, pulsing light.
+5. Left and right arms: each about 38 x 8 units. Attach at the sides of the torso near (50, 122) and (130, 122). Keep these as separate movable pieces so the demo can swing them. Short bars are enough; small mitten or hinge details are optional.
+6. Legs: two simple pieces, each about 8 x 40 units. Place them below the torso, centered near x=72 and x=108, beginning around y=176 and ending by y=220. Keep them separate so they can swing slightly as the body moves.
+7. Personal details: choose only two or three per character: corner screws, a seam, one sticker patch, an offset panel, a small side tab, or a tiny antenna. Keep details away from the face and chest-light areas.
+
+MAKE THREE CHARACTERS, NOT A WHOLE COLLECTION
+- Bot 01: the clean, closest-to-the-physical-keychain design. Square head, simple torso, minimal details.
+- Bot 02: same proportions, but a slightly wider head or small side tabs; one distinctive surface detail.
+- Bot 03: same anchor points, but an offset panel, small antenna, or asymmetrical detail.
+Keep the face and chest-light placement identical across all three. This lets one set of interactions work for the whole group while each bot still feels individual.
+
+WHAT NOT TO DRAW YET
+- Do not draw the six facial expressions. The current demo creates happy, calm, excited, sad, angry, and scared faces in code and places them in the head.
+- Do not draw the glowing chest color or shadow. The demo animates the chest light.
+- Do not draw the rack, hook, name tape, selection outline, or control stickers. Those are interface elements.
+- Do not create a large set of extra robots before one complete character feels right.
+
+LAYER / FILE SETUP
+If drawing in a vector app, keep one SVG per bot and group the parts with these IDs: keyring, head, neck, torso, arm-left, arm-right, leg-left, leg-right, details. If drawing in Procreate or another raster app, use the same group names as layers and keep every layer on the same 180 x 240 artboard. This keeps the parts aligned when exported. Use transparent backgrounds.
+
+FIRST PASS CHECKLIST
+[ ] Draw Bot 01 with the correct silhouette and blank face/chest areas.
+[ ] Check it at small size; the head, torso, and keyring should still read clearly.
+[ ] Draw Bot 02 and Bot 03 by changing only a few silhouette or surface details.
+[ ] Keep the anchor points, face space, and chest-light space consistent across all three.
+[ ] Export one transparent version of each bot before creating any optional expressions or stickers.
